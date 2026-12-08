@@ -55,9 +55,15 @@ API desenvolvida individualmente com Laravel, voltada ao gerenciamento de dados 
 
 ### Biscolim — projeto colaborativo
 
-Projeto web desenvolvido em equipe para uma marca de produtos artesanais, com foco na presença digital e apresentação da marca e de seus produtos.
+Projeto web desenvolvido em equipe para uma marca de produtos artesanais, com foco na presença digital, apresentação da marca e experiência de navegação.
 
-**Experiência:** desenvolvimento colaborativo de uma solução web voltada a um negócio real.
+**Minhas contribuições:**
+- Desenvolvimento da área de produtos.
+- Tratamento e preparação de imagens utilizadas no site.
+- Participação na criação e aplicação da identidade visual.
+- Desenvolvimento completo da funcionalidade/área Colher de Mel.
+- Criação de um personagem 3D animado — um ursinho que aparece acenando no site.
+- Testes de segurança, identificação de pontos vulneráveis e correção de problemas encontrados.
 
 **Tecnologias utilizadas no projeto:** PHP, Laravel, JavaScript, MySQL, HTML, CSS e Bootstrap.
 
@@ -67,7 +73,13 @@ Projeto web desenvolvido em equipe para uma marca de produtos artesanais, com fo
 
 Aplicação Laravel desenvolvida em equipe para reunir diferentes áreas da operação Brasil Dash em uma plataforma integrada.
 
-**Módulos e áreas documentados no projeto:**
+**Minhas contribuições:**
+- Participação na definição da identidade visual.
+- Desenvolvimento do módulo de serviços de ponta a ponta, incluindo cadastro, edição, exclusão, gerenciamento administrativo e exibição pública.
+- Testes manuais voltados à segurança e ao funcionamento da aplicação.
+- Correções, melhorias e refinamentos em diferentes áreas do site.
+
+**Módulos e áreas do projeto:**
 - Site institucional e portfólio.
 - Painel administrativo para gestão de serviços e projetos.
 - Área de produtos, checkout e pedidos.
@@ -76,10 +88,10 @@ Aplicação Laravel desenvolvida em equipe para reunir diferentes áreas da oper
 
 **Tecnologias documentadas:** PHP 8.3+, Laravel 13, Blade, Tailwind CSS, Alpine.js, Vite e integração de pagamentos Asaas.
 
-🔗 [Acessar repositório Dash System](https://github.com/williambergsenaidstatui-debug/dash_system)
+🔗 [Acessar repositório Dash System](https://github.com/williambergsenaidstatui-debug/dash_system)  
 🌐 [Brasil Dash](https://brasildash.com.br)
 
-> **Autoria:** Marvel API foi desenvolvido individualmente. Biscolim e Dash System são projetos colaborativos. As funcionalidades listadas descrevem os projetos; não representam necessariamente autoria individual de cada módulo.
+> **Autoria:** Marvel API foi desenvolvido individualmente. Biscolim e Dash System são projetos colaborativos. As contribuições descritas em cada projeto indicam minha participação individual; as demais funcionalidades e módulos representam o trabalho conjunto da equipe.
 
 ---
 
