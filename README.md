@@ -1,78 +1,73 @@
 # Olá! Eu sou Leonardo Vieira 👋
 
-### Desenvolvedor Web Full Stack | PHP • Laravel • JavaScript
+### Desenvolvedor Web Full Stack
+**PHP · Laravel · JavaScript · MySQL**
 
-Sou desenvolvedor web com experiência prática no desenvolvimento de aplicações e soluções digitais em equipe.
+Desenvolvedor web com experiência prática em projetos reais e desenvolvimento colaborativo. Trabalho tanto no Front-end quanto no Back-end, criando interfaces, implementando funcionalidades, integrando APIs e estruturando bancos de dados relacionais.
 
-Atuo no desenvolvimento Front-end e Back-end, criação e integração de APIs, autenticação de usuários, controle de permissões e estruturação de bancos de dados relacionais.
-
-Tenho foco em boas práticas de desenvolvimento, segurança das aplicações e qualidade das entregas, buscando constantemente aprimorar minhas habilidades e evoluir profissionalmente.
+Tenho interesse especial em desenvolvimento Back-end, integração entre sistemas e construção de aplicações seguras. Valorizo código organizado, validação cuidadosa e entregas bem testadas.
 
 ---
 
-## 🚀 Tecnologias e ferramentas
+## 🧰 Tecnologias e ferramentas
 
-### Back-end
+**Back-end**
 - PHP
 - Laravel
 - APIs REST
-- Autenticação e controle de permissões
+- Autenticação por tokens e controle de permissões
 
-### Front-end
+**Front-end**
 - HTML5
 - CSS3
 - JavaScript
 - Bootstrap
 
-### Banco de dados
+**Banco de dados**
 - MySQL
 
-### Ferramentas e práticas
+**Ferramentas e práticas**
 - Git e GitHub
-- Versionamento e colaboração em equipe
 - Migrations e Eloquent ORM
-- Testes manuais e validação funcional
 - Integração entre sistemas
+- Testes manuais e validação funcional
+- Desenvolvimento colaborativo
 
 ---
 
-## 💻 Projetos em destaque
+## 🚀 Projetos
 
 ### Brasil Dash
-**Desenvolvimento de soluções digitais**
+Desenvolvimento colaborativo de soluções web para diferentes necessidades de negócio, incluindo sistemas, sites e integrações.
 
-Participação no desenvolvimento de soluções web em equipe, utilizando tecnologias modernas para construção de aplicações e integrações entre sistemas.
+**Stack:** PHP, Laravel, JavaScript, MySQL, HTML, CSS, Bootstrap e APIs.
 
-**Tecnologias:** PHP, Laravel, JavaScript, MySQL, HTML, CSS, Bootstrap e APIs.
-
-🔗 [Acessar o site](https://brasildash.com.br)
+🔗 [brasildash.com.br](https://brasildash.com.br)
 
 ### Biscolim
-**Plataforma web comercial**
+Projeto web para uma marca de produtos artesanais, com presença institucional e apresentação de produtos.
 
-Participação no desenvolvimento de uma plataforma web para uma marca de produtos artesanais, com apresentação institucional, catálogo de produtos e recursos de atendimento.
+**Stack:** PHP, Laravel, JavaScript, MySQL, HTML, CSS e Bootstrap.
 
-**Tecnologias:** PHP, Laravel, JavaScript, MySQL, HTML, CSS e Bootstrap.
+🔗 [biscolim.com.br](https://biscolim.com.br)
 
-🔗 [Acessar o site](https://biscolim.com.br)
-
-*Os projetos são desenvolvidos em equipe. Os estudos de caso apresentam minha experiência sem disponibilizar códigos-fonte proprietários.*
+> Os projetos são desenvolvidos em equipe. As descrições destacam minha experiência sem expor código-fonte ou informações proprietárias.
 
 ---
 
-## 🎯 Objetivos profissionais
+## 🎯 Foco profissional
 
-Busco minha primeira oportunidade profissional na área de desenvolvimento de software, onde possa contribuir com meus conhecimentos, participar de projetos reais e continuar evoluindo tecnicamente.
+Quero continuar evoluindo como desenvolvedor Full Stack, contribuindo com projetos reais e aprofundando meus conhecimentos em Back-end, APIs, segurança e integração de aplicações.
 
-Tenho interesse especial em desenvolvimento Back-end, arquitetura de sistemas, APIs e integração de aplicações.
-
----
-
-## 📫 Contato
-
-- GitHub: [@leonardovieiratatui-max](https://github.com/leonardovieiratatui-max)
-- Portfólio: Em construção
+Estou aberto a oportunidades de estágio e posições júnior na área de desenvolvimento de software.
 
 ---
 
-*Em constante aprendizado e evolução.*
+## 📫 Onde me encontrar
+
+- **LinkedIn:** [Leonardo Vieira](https://www.linkedin.com/in/leonardo-vieira-a37014455/)
+- **GitHub:** [@leonardovieiratatui-max](https://github.com/leonardovieiratatui-max)
+
+---
+
+*Aprendizado contínuo, prática e evolução constante.*
