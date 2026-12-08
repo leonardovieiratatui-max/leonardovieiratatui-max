@@ -62,10 +62,10 @@ Projeto web desenvolvido em equipe para uma marca de produtos artesanais, com fo
 - Tratamento e preparação de imagens utilizadas no site.
 - Participação na criação e aplicação da identidade visual.
 - Desenvolvimento completo da funcionalidade/área Colher de Mel.
-- Criação de um personagem 3D animado — um ursinho que aparece acenando no site.
+- Criação de um personagem 3D animado — um ursinho que aparece acenando no site, utilizando Three.js para a experiência 3D e GSAP para as animações.
 - Testes de segurança, identificação de pontos vulneráveis e correção de problemas encontrados.
 
-**Tecnologias utilizadas no projeto:** PHP, Laravel, JavaScript, MySQL, HTML, CSS e Bootstrap.
+**Tecnologias utilizadas no projeto:** PHP, Laravel, JavaScript, Three.js, GSAP, MySQL, HTML, CSS e Bootstrap.
 
 🌐 [Acessar o site Biscolim](https://biscolim.com.br)
 
